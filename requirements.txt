@@ -1,0 +1,6 @@
+flask==3.0.3
+flask-cors==5.0.0
+python-dotenv==1.0.1
+gunicorn==23.0.0
+google-cloud-storage==2.18.2
+google-cloud-aiplatform==1.71.1
